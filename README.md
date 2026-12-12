@@ -4,6 +4,6 @@ A collection of my web development exercises and experiments as I learn. I'm sta
 
 ## What's in here
 
-- `html-basics/` - basic page structure and headings
+- `html-basics/` - basic page structure headings and lists
 
 I'll add more folders as I learn new things. Bigger projects go in their own repos.
