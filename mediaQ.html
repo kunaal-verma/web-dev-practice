@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Media Queries</title>
+        <style>
+            @media (min-width:701px){
+                body{
+                    background-color:rebeccapurple;
+                }
+            }
+            @media(max-width:700px){
+                body{
+                    background-color:orange;
+                }
+            }
+            @media(min-width:701px){
+                form{
+                    display:inline-block;
+                    background-color:blue;
+                    padding:15px;
+                }
+                form:hover{
+                    background-color:lightblue;
+                }
+                button{
+                    background-color:green;
+                    padding:15px;
+                }
+                button:hover{
+                        background-color:lightgreen;
+                    }
+            }
+            @media(max-width:700px){
+                form{
+                    display:inline-block;
+                    background-color:hotpink;
+                    padding:15px;
+                }
+                button{
+                    background-color:yellow;
+                    padding:15px;
+                }
+                button:hover{
+                        background-color:lightyellow;
+                    }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>WELCOME TO MY WEBPAGE</h1>
+        <h2>Media Queries Practice</h2>
+        <form>
+        <input list="Countries" name="Country" placeholder="Select a country">
+        <datalist id="Countries">
+            <option value="India">
+            <option value="USA">
+            <option value="UK">
+            <option value="Canada">
+            <option value="Australia">
+            <option value="Jamaica">
+            <option value="Zimbabwe">
+            </option>
+        </datalist>
+        </form>
+        <br><br><button>Click Me!</button>
+    </body>
+</html>
