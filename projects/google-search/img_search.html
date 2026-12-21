@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Image Search</title>
+        <style>
+            body {
+                background-color: rgb(34, 36, 41);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 85vh;
+                flex-direction: column;
+                padding-left:70px;
+                margin-top: 10px;
+            }
+
+            .logo {
+                position: relative;
+                display: inline-block;
+                margin-bottom: 2px;
+            }
+
+            h1 {
+                color: whitesmoke;
+                font-size: 80px;
+                font-family: Arial, sans-serif;
+                font-weight: 50;
+                margin-top:53px;
+                margin-bottom:20px;
+            }
+
+            .images-label {
+                position: absolute;
+                right: 0;
+                bottom: 15px;
+                color: #4285f4;
+                font-family: Arial, sans-serif;
+                font-size: 16px;
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+            }
+
+            input[type="text"] {
+                color: aliceblue;
+                font-size: 17px;
+                padding-left: 20px;
+                width: 600px;
+                height: 45px;
+                border-radius: 30px;
+                background-color: rgb(54, 56, 63);
+                border: none;
+            }
+
+            input[type="submit"] {
+                height: 30px;
+                border-radius: 10px;
+                background-color: rgb(52, 120, 246);
+                color: white;
+                border: none;
+            }
+            #home{
+                position:absolute;
+                top: 40px;
+                right:50px;
+                color:whitesmoke;
+                font-size:20px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="logo">
+            <h1>Google</h1>
+            <span class="images-label">Images</span>
+        </div>
+
+        <form action="https://www.google.com/search">
+            <input type="text" name="q">
+            <input type="hidden" name="tbm" value="isch">
+            <input type="submit" value="Google Image Search">
+        </form>
+        <a id="home" href="index.html">Home</a>
+    </body>
+</html>

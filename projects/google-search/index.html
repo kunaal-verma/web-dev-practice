@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Home</title>
+        <style>
+            body{
+                background-color: rgb(34, 36, 41);
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                height:85vh;
+                flex-direction:column;
+                padding-left:70px;
+            }
+            form{
+                display:flex;
+                flex-direction:column;
+                justify-content:center;
+                align-items:center;
+                gap:20px;
+                }
+            h1{
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                font-size:80px;
+                font-family: arial,sans-serif ;
+                font-weight: 50;
+                margin-bottom: 20px;
+            }
+            input[type="text"]{
+                color:aliceblue;
+                font-size:17px;
+                padding-left: 20px;
+            }
+            #image{
+                position:absolute;
+                top: 40px;
+                right:50px;
+                color:whitesmoke;
+                font-size:20px;
+            }
+            #image:hover{
+                    color:rgb(193, 191, 191);
+            }
+            #advanced{
+                position:absolute;
+                top: 80px;
+                right:50px;
+                color:whitesmoke;
+                font-size:20px;
+                margin:0;
+            }
+            #advanced:hover{
+                color:rgb(193, 191, 191);
+            }
+            .buttons{
+                display:flex;
+                gap:20px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 style="color:whitesmoke;">Google</h1>
+        <form action="https://www.google.com/search">
+            <input type="text" name="q" style="width:600px; height:45px; border-radius:30px; background-color:rgb(54,56,63); border:none;">
+            <div class="buttons">
+            <input type="submit" value="Google Search" style="height:30px; border-radius:10px; background-color:rgb(52,120,246); color:white;">
+            <input type="submit" name="btnI" value="I'm Feeling Lucky" style="height: 30px; border-radius: 10px; background-color:rgb(52,120,246); color:white;">
+            </div>
+        </form>
+        <a id="image" href="img_search.html">Image Search</a>
+        <a id="advanced" href="adv_search.html">Advanced Search</a>
+    </body>
+</html>
